@@ -26,7 +26,6 @@ Também percebi uma demora no carregamento inicial do jogo.
 
 ## Download
 
-[📥 Acessar arquivos no Google Drive](https://drive.google.com/drive/folders/1CYG9vaZvKh61gGvbsRUadkY3f5wdBQsa?usp=sharing)
 
 ## Créditos
 
